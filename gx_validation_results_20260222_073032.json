@@ -1,0 +1,53 @@
+{
+  "run_time": "2026-02-22T07:30:32.664233",
+  "dataset": "customer_data_10000.csv",
+  "total_rows": 10000,
+  "total_expectations": 34,
+  "passed": 30,
+  "failed": 4,
+  "quality_score_pct": 88.2,
+  "failed_details": [
+    {
+      "column": "customer_id",
+      "expectation_type": "expect_column_values_to_be_unique",
+      "unexpected_count": 2,
+      "unexpected_pct": 0.020002000200020003,
+      "sample_values": [
+        "CUST000109",
+        "CUST000109"
+      ]
+    },
+    {
+      "column": "customer_id",
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "unexpected_count": 1,
+      "unexpected_pct": 0.01,
+      "sample_values": [
+        NaN
+      ]
+    },
+    {
+      "column": "customer_id",
+      "expectation_type": "expect_column_values_to_match_regex",
+      "unexpected_count": 2,
+      "unexpected_pct": 0.020002000200020003,
+      "sample_values": [
+        "vivek",
+        "@CUST000122"
+      ]
+    },
+    {
+      "column": "joining_date",
+      "expectation_type": "expect_column_values_to_not_match_regex",
+      "unexpected_count": 158,
+      "unexpected_pct": 1.6175266175266174,
+      "sample_values": [
+        "0000-00-00",
+        "0000-00-00",
+        "0000-00-00",
+        "99/99/9999",
+        "0000-00-00"
+      ]
+    }
+  ]
+}
